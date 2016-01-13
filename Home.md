@@ -19,7 +19,9 @@ A full installation of the client-library will include the following files.
 >     <script src="/js/classes/map.js"></script>
 >     <script src="/js/timemap.js"></script>
 >     <!-- End JS includes for ng-TimeMap  -->
+
 At minimum, you need the following:
+
 >    <script src="/plugins/js/jquery.multi-select.js" type="text/javascript"></script>
 >     <script src="/js/lib/overloads.js"></script>
 >     <script src="/js/classes/ui.js"></script>
